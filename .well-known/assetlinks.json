@@ -4,9 +4,15 @@
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.marcelo1983daviart.treino",
-      "sha256_cert_fingerprints": [
-        "1A:FC:32:26:C9:FF:B3:6E:AC:60:74:32:CD:12:7B:7B:09:0E:7E:59:64:FE:72:30:82:2C:D8:04:31:99:13:4A"
-      ]
+      "sha256_cert_fingerprints": ["1A:FC:32:26:C9:FF:B3:6E:AC:60:74:32:CD:12:7B:7B:09:0E:7E:59:64:FE:72:30:82:2C:D8:04:31:99:13:4A"]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.marcelo1983daviart.casaemdia",
+      "sha256_cert_fingerprints": ["6B:4E:33:1A:EE:CC:87:F0:D2:63:C5:C0:A4:28:7F:E2:32:BE:42:E9:A3:9E:38:42:52:F1:35:D6:E1:8C:98:BD"]
     }
   }
 ]
