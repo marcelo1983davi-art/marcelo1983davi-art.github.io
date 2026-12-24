@@ -14,5 +14,13 @@
       "package_name": "io.github.marcelo1983daviart.casaemdia",
       "sha256_cert_fingerprints": ["6B:4E:33:1A:EE:CC:87:F0:D2:63:C5:C0:A4:28:7F:E2:32:BE:42:E9:A3:9E:38:42:52:F1:35:D6:E1:8C:98:BD"]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.marcelo1983daviart.meutrt",
+      "sha256_cert_fingerprints": ["8D:8D:CF:EF:D6:73:2B:9B:30:8A:96:3B:64:44:56:13:72:ED:6D:BF:38:98:B1:55:B9:FA:F7:EB:73:22:BF:DA"]
+    }
   }
 ]
