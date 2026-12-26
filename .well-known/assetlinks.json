@@ -1,26 +1,50 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.marcelo1983daviart.treino",
-      "sha256_cert_fingerprints": ["1A:FC:32:26:C9:FF:B3:6E:AC:60:74:32:CD:12:7B:7B:09:0E:7E:59:64:FE:72:30:82:2C:D8:04:31:99:13:4A"]
+      "sha256_cert_fingerprints": [
+        "1A:FC:32:26:C9:FF:B3:6E:AC:60:74:32:CD:12:7B:7B:09:0E:7E:59:64:FE:72:30:82:2C:D8:04:31:99:13:4A"
+      ]
     }
   },
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.marcelo1983daviart.casaemdia",
-      "sha256_cert_fingerprints": ["6B:4E:33:1A:EE:CC:87:F0:D2:63:C5:C0:A4:28:7F:E2:32:BE:42:E9:A3:9E:38:42:52:F1:35:D6:E1:8C:98:BD"]
+      "sha256_cert_fingerprints": [
+        "6B:4E:33:1A:EE:CC:87:F0:D2:63:C5:C0:A4:28:7F:E2:32:BE:42:E9:A3:9E:38:42:52:F1:35:D6:E1:8C:98:BD"
+      ]
     }
   },
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.marcelo1983daviart.meutrt",
-      "sha256_cert_fingerprints": ["8D:8D:CF:EF:D6:73:2B:9B:30:8A:96:3B:64:44:56:13:72:ED:6D:BF:38:98:B1:55:B9:FA:F7:EB:73:22:BF:DA"]
+      "sha256_cert_fingerprints": [
+        "8D:8D:CF:EF:D6:73:2B:9B:30:8A:96:3B:64:44:56:13:72:ED:6D:BF:38:98:B1:55:B9:FA:F7:EB:73:22:BF:DA"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.marcelo1983daviart.relogiomundial",
+      "sha256_cert_fingerprints": [
+        "AA:CD:E9:1A:CE:F3:D6:E2:52:B6:6A:1A:86:FA:89:6D:26:6E:7D:6B:7E:7C:D0:9B:09:85:6A:A1:69:53:F7:F2"
+      ]
     }
   }
 ]
